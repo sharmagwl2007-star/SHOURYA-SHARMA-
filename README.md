@@ -3,7 +3,9 @@
 
 Intelligent LLM firewall​
 PromptShield AI – Intelligent LLM Firewall is a security system that protects AI models from malicious prompts and data leaks.
+
 🇭​🇴​🇼​ 🇮​🇹​ 🇼​🇴​🇷​🇰​🇸​ :
+
 User Input: User sends a prompt.
 Input Scanning: Detects prompt injection and jailbreak attacks.
 Risk Scoring: Assigns a risk score (0–100).
